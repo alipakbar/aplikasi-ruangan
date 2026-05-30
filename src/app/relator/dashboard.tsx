@@ -8,7 +8,7 @@ import {
   StatusBar,
 } from 'react-native';
 import { useRouter } from 'expo-router';
-import { useRoomContext } from '../context/RoomContext';
+import { useRoomContext } from '../../context/RoomContext';
 
 type RoomStatus = 'aktif' | 'menunggu' | 'kosong' | 'tidak_hadir';
 

@@ -9,7 +9,7 @@ import {
   Animated,
 } from 'react-native';
 import { useRouter, useLocalSearchParams } from 'expo-router';
-import { useRoomContext } from '../context/RoomContext';
+import { useRoomContext } from '../../context/RoomContext';
 
 type ConfirmState = 'masuk' | 'tidak' | null;
 

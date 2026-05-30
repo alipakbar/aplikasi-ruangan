@@ -7,7 +7,7 @@ import {
   StatusBar,
 } from 'react-native';
 import { Slot } from 'expo-router';
-import { RoomProvider } from './context/RoomContext';
+import { RoomProvider } from './../context/RoomContext';
 function SplashScreen({ onFinish }: { onFinish: () => void }): React.JSX.Element {
   const iconScale   = useRef(new Animated.Value(0.6)).current;
   const iconOpacity = useRef(new Animated.Value(0)).current;
