@@ -61,7 +61,3 @@ eas build -p android --profile preview
 |---|---|
 | Relator Kelas | Konfirmasi kehadiran dosen di ruangan |
 | Mahasiswa | Melihat ketersediaan ruangan & status dosen |
-
-## Screenshot
-
-Terlampir dalam folder `screenshots/`.
